@@ -1,6 +1,14 @@
 # Automatic Diffuser
 
-An Arduino Uno prototype that releases two scents at set times while an episode plays. A 16x2 LCD shows the episode and a running timer.
+A prototype that sprays a matching scent during each act of a movie, so the audience can smell the story as well as see and hear it.
+
+## The idea
+
+The plan was to combine this device with research from a perfume company, which would produce the scent for each act. The final version would run for several hours, the full length of a movie, and release each scent at the right moment.
+
+## What this prototype does
+
+This is the first step: an Arduino Uno that releases two scents at set times while an episode plays. A 16x2 LCD shows the episode and a running timer, and buttons change the episode or pause it.
 
 ## Pins
 
@@ -19,7 +27,11 @@ Library: **LiquidCrystal I2C** by Frank de Brabander.
 
 ## Known limits
 
-This is a prototype. The schedule repeats every minute (5, 10 and 15 seconds), it is the same for all three episodes, and the timer is only corrected for one pause.
+The test schedule repeats every minute (at 5, 10 and 15 seconds) and is the same for all three episodes. The timer is only corrected for one pause. A full movie would need its own schedule and a timer that stays correct for hours.
+
+## Status
+
+I cleaned up the code for this repo. This version compiles, but it has not been tested on the real hardware since then.
 
 ## License
 

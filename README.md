@@ -29,10 +29,6 @@ Library: **LiquidCrystal I2C** by Frank de Brabander.
 
 The test schedule repeats every minute (at 5, 10 and 15 seconds) and is the same for all three episodes. The timer is only corrected for one pause. A full movie would need its own schedule and a timer that stays correct for hours.
 
-## Status
-
-I cleaned up the code for this repo. This version compiles, but it has not been tested on the real hardware since then.
-
 ## License
 
 MIT. See [LICENSE](LICENSE).

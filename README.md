@@ -1,6 +1,6 @@
 # Automatic Diffuser
 
-A prototype that sprays a matching scent during each act of a movie, so the audience can smell the story as well as see and hear it.
+A prototype from 2022 that sprays a matching scent during each act of a movie, so the audience can smell the story as well as see and hear it.
 
 ## The idea
 
